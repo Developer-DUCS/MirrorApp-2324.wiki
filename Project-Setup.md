@@ -189,10 +189,8 @@ Third, set up the capacitor requirements
 * if the android screen is white or has any sort of connection error (i.e. "ERR_CONNECTION_TIMED_OUT" or "ERR_CONNECTION_REFUSED")
 1. edit the `capacitor.config.json` file
 2. change the "server", "url" to "http://*your machine's IPv4*:3000
-3. save and re-run
+3. save file and re-run
 
-* If your android screen is white or has a web error, try changing the `capacitor.config.json` file. 
-* In `capacitor.config.json`, change your "server" "url" to your Ipv4 default gateway
-
-* You can find your ipv4 by typing `cmd` in your windows search then `ipconfig`
-* You can find your ipv4 in Linux by typing `hostname -I` into terminal
+Finding ip addresses:
+* Windows: type `cmd` into terminal then `ipconfig`
+* Linux: type `hostname -I` into terminal
