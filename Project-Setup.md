@@ -56,6 +56,8 @@ MY_ENVIRONMENT=development </pre></code>
 Run these commands to start the development build.
 * `npm install --force` (Make sure you are in the drury_mirror_portal folder)
 * `npm run dev`
+Additional installs: 
+* `npm install multer --force` (for image uploading)
 
 ## Production
 
