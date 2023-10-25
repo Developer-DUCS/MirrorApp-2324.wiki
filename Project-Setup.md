@@ -40,6 +40,8 @@ Replace the values of these in .env file
 * MYSQL_DB
 * MYSQL_PORT 
 
+Access the following google docs to see SENGRID_API_KEY and JWT_SECRET values
+
 <pre><code>NEXTAUTH_URL=http://localhost:3000/
 NEXT_PUBLIC_API_PATH= keep empty
 SENDGRID_API_KEY= sendgrid api key
@@ -56,7 +58,8 @@ MY_ENVIRONMENT=development </pre></code>
 Run these commands to start the development build.
 * `npm install --force` (Make sure you are in the drury_mirror_portal folder)
 * `npm run dev`
-Additional installs: 
+
+Additional installs if errors occur: 
 * `npm install multer --force` (for image uploading)
 
 ## Production
