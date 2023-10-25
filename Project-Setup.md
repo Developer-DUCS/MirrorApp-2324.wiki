@@ -40,7 +40,9 @@ Replace the values of these in .env file
 * MYSQL_DB
 * MYSQL_PORT 
 
-Access the following google docs to see SENGRID_API_KEY and JWT_SECRET values
+Access the following google docs to see SENGRID_API_KEY and JWT_SECRET values:
+
+https://docs.google.com/document/d/1_03VPJplpfEtwF2HnyLsmDc9keWnRRn1STmURelP3s0/edit
 
 <pre><code>NEXTAUTH_URL=http://localhost:3000/
 NEXT_PUBLIC_API_PATH= keep empty
