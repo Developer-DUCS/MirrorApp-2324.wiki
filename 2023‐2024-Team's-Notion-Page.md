@@ -1,9 +1,9 @@
 ## About the Notion Page
 The team uses Notion for all project management operations. This is where product features are created, tasks are managed, and sprints are documented. 
 
-# Project Management
-# Product Backlog
-# Project Information
+### Project Management
+### Product Backlog
+### Project Information
 
 ## Sprint Links
 [Sprint 4](https://shard-hawthorn-a69.notion.site/Sprint-4-eecc7b6df586499483ee2d7c387d1de5)
