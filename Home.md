@@ -38,4 +38,4 @@ The Drury Mirror App is a customer-facing mobile app used to fetch data from the
    * The end product from the Reflecting DUCS of 2022-23 R&D 1 and 2
 
 ### 2023-2024
-* [2023-2024 Notion Page](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/2023%E2%80%902024-Team's-Notion-Page)
+* [2023-2024 Team's Notion Page](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/2023%E2%80%902024-Team's-Notion-Page)
