@@ -1,7 +1,7 @@
 ## About the Notion Page
 The team uses Notion for all project management operations. This is where product features are created, tasks are managed, and sprints are documented. 
 
-### Project Management
+### [Project Management](https://www.notion.so/Project-Management-0afb96c8e231479f99b03b9b7de24e18)
 ### Product Backlog
 ### Project Information
 
