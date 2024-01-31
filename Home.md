@@ -7,6 +7,7 @@
 The Drury Mirror App is a customer-facing mobile app used to fetch data from the Drury Mirror Website and deliver articles written by the Drury Mirror to users on the app.
 
 ## Table of Contents
+### 2022-2023
 * [About Us](about-us)
   * Team overview.
 * [Project Setup](project-setup)
@@ -35,3 +36,5 @@ The Drury Mirror App is a customer-facing mobile app used to fetch data from the
    * Links to the 2 posters, one for CCSC and one for Fusion Day
 * [Mirror BETA](mirror-beta) 
    * The end product from the Reflecting DUCS of 2022-23 R&D 1 and 2
+
+### 2023-2024
