@@ -9,11 +9,13 @@ The team uses Notion for all project management operations. This is where produc
 ### [Project Information](https://www.notion.so/Project-Information-4bbe1d5a8dfe4d249c3f6e35022f701a)
 
 ## Sprint Links
-[Sprint 1](https://www.notion.so/Sprint-1-d05990a62bda474595603ccefc37de7e)
+[Sprint 0](https://shard-hawthorn-a69.notion.site/Sprint-0-4a7b378c6bcc49b9b132feb0f0804908)
 
-[Sprint 2](https://www.notion.so/Sprint-2-faaa31dc3d4c45bca493254241ecd6ec)
+[Sprint 1](https://shard-hawthorn-a69.notion.site/Sprint-1-d05990a62bda474595603ccefc37de7e)
 
-[Sprint 3](https://www.notion.so/Sprint-3-1d3daf81588c4af7ab67a0c9b2b6c8d3)
+[Sprint 2](https://shard-hawthorn-a69.notion.site/Sprint-2-faaa31dc3d4c45bca493254241ecd6ec)
+
+[Sprint 3](https://shard-hawthorn-a69.notion.site/Sprint-3-1d3daf81588c4af7ab67a0c9b2b6c8d3)
 
 [Sprint 4](https://shard-hawthorn-a69.notion.site/Sprint-4-eecc7b6df586499483ee2d7c387d1de5)
 
@@ -23,4 +25,4 @@ The team uses Notion for all project management operations. This is where produc
 
 [Sprint 8](https://shard-hawthorn-a69.notion.site/Sprint-8-85bb90f376604d7690c3f00f48822091)
 
-[Sprint 9](https://www.notion.so/Sprint-9-1f7d152d248e4fb3adf69d9081eb37cd)
+[Sprint 9](https://shard-hawthorn-a69.notion.site/Sprint-9-1f7d152d248e4fb3adf69d9081eb37cd)
