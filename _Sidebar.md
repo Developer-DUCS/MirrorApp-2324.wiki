@@ -8,4 +8,4 @@
 
 # 2023-2024
 * [2023-2024 Team's Notion Page](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/2023%E2%80%902024-Team's-Notion-Page)
-* [Setup](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/Project-Setup)
+* [Setup](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/Setup-2023%E2%80%902024)
