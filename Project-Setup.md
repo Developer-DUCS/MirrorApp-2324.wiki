@@ -127,7 +127,7 @@ MY_ENVIRONMENT=production </pre></code>
 ## Mobile
 
 ### iOS
-To start you must be in the `Mobile-App-Prod` branch.
+To start you must be in the `main-frontend` branch.
 
 * Make sure Xcode is installed and completely updated.
 * Run `ipconfig getifaddr en0` to get your IP address.
@@ -139,6 +139,19 @@ To start you must be in the `Mobile-App-Prod` branch.
 * Run the command `npx cap run ios` (Home Brew & Cocoapods need to be installed)
 * Xcode and the simulator will launch, just wait for the files to be indexed. 
 * Make sure a device is selected, then select the play button.
+
+Setup MySQL locally: 
+* run command `brew services start mysql`
+* use the following settings and test the connection 
+    - if the connection is unsuccessful, run `brew services list` to make sure mysql is running 
+    - and run  `ps aux | grep mysql` to check the active connections
+￼
+<img width="897" alt="Screenshot 2024-02-10 at 11 07 13 PM" src="https://github.com/Developer-DUCS/MirrorApp-2324/assets/76448966/7afd580d-8ac2-49b5-9ba7-002e651e9f7d">
+
+* then run the mirror.sql query and the testvalues.sql query on the local connection on workbench (located in `main-backend` branch)
+* on a third terminal (right click on backend -> "open in integrated terminal"):
+- run `node mysqldb.js`
+
 
 Launch on physical iPhone
 * #### Make sure the phone is on the same network and subnet as the computer you are using.
