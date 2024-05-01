@@ -20,3 +20,4 @@ The Drury Mirror App is a customer-facing mobile app used to fetch data from the
 * [Setup](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/Setup-2023%E2%80%902024)
   * The current method on how to set up the applications and servers.
 * Branch Management Strategy
+* Additional Notes
