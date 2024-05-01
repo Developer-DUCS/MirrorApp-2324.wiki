@@ -19,5 +19,5 @@ The Drury Mirror App is a customer-facing mobile app used to fetch data from the
   * 2023-2024 team's progress on their notion page.
 * [Setup](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/Setup-2023%E2%80%902024)
   * The current method on how to set up the applications and servers.
-* [Codebase Explantation]()
+* [Codebase Explantation](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/Codebase-Explanation)
 * [Additional Notes](https://github.com/Developer-DUCS/MirrorApp-2324/wiki/Additional-Notes)
